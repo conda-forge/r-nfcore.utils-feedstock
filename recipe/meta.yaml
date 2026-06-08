@@ -1,4 +1,4 @@
-{% set version = "0.0.1" %}
+{% set version = "0.0.2" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -8,7 +8,7 @@ package:
 source:
   url:
     - https://github.com/nf-core/r-nf-core-utils/releases/download/{{ version }}/nfcore.utils_{{ version }}.tar.gz
-  sha256: 079b80a793ac1ca5ca07594a1f4525dc819b1f25fbe2de55fb16b0ffec697e52
+  sha256: 591d8545e90ff19b93fbef1a6beb6e950b53c94cc86d785683984d1f0ed1e17f
 
 build:
   number: 0
