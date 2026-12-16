@@ -3,7 +3,7 @@
 
 package:
   name: r-nfcore.utils
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -11,7 +11,7 @@ source:
   sha256: e40afb08747954d753775493691daac561fa94d3e41d1762605ca99da1e07e36
 
 build:
-  number: 0
+  number: 1
   script: "{{ R }} CMD INSTALL --build ."
   rpaths:
     - lib/R/lib/
